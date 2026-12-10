@@ -1,0 +1,17 @@
+### TESTE DE API COM CLIENT REST DO VS CODE
+### variáveis locais
+@baseUrl = http://localhost:3001
+
+### 1. Requisição GET de Rooms
+GET {{baseUrl}}/rooms
+
+### 2. Requisição POST de Reservations
+POST {{baseUrl}}/reservations
+Content-Type: application/json
+
+{
+  "guestName": "Maria Silva",
+  "roomId": 2,
+  "checkIn": "2026-12-11",
+  "checkOut": "2026-12-14"
+}
