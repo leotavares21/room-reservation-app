@@ -80,4 +80,24 @@ export class ReservationsService {
 
     return reservation;
   }
+
+  remove(id: number) {
+    // 1. Encontrar a reserva
+    const index = this.reservations.findIndex(
+      (reservation) => reservation.id === id,
+    );
+
+    // 2. Verificar se existe
+    if (index === -1) {
+      throw new NotFoundException('Reserva não encontrada');
+    }
+
+    // 3. Remover a reserva
+    this.reservations.splice(index, 1);
+
+    // 4. Retornar confirmação
+    return {
+      message: 'Reserva cancelada com sucesso',
+    };
+  }
 }

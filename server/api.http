@@ -15,3 +15,6 @@ Content-Type: application/json
   "checkIn": "2026-12-11",
   "checkOut": "2026-12-14"
 }
+
+DELETE {{baseUrl}}/reservations/2
+
